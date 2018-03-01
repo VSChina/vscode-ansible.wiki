@@ -1,5 +1,5 @@
 # Contributing to Code
-There are many ways to contribute to the Code project: logging bugs, submitting pull requests, reporting issues, and creating suggestions.
+There are many ways to contribute to ansible extension: logging bugs, submitting pull requests, reporting issues, and creating suggestions.
 
 ## Build and Run
 
